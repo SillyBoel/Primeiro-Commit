@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(69, 61, 61);
+}
+#p1{
+    color: rgb(0, 208, 255);
+}
+#p2{
+    color: rgb(0, 197, 102);
+}
+.p2{
+    color: violet !important;
+    font-family: 'comic sans ms';
+    font-size: 90px;
+    
+}
+.botao_comum{
+    background-color: azure;
+    border: 10px solid greenyellow;
+    border-radius: 3px;
+    height: 45px;
+}
+.botao_confirm{
+    background-color: rgb(22, 224, 4);
+    border: 15px solid rgb(252, 252, 252);
+    border-radius: 3;
+    height: 70px;
+    width: 70px;
+}
+body > p{
+    color: rgb(255, 0, 0);
+}
+div ~ p{
+    color: rgb(203, 222, 0);
+}
+div ~ button:hover{
+    background-color: blue;
+    color: aliceblue;
+    width: 150px;
+    height: 100px;
+}

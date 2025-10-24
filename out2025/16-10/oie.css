@@ -1,0 +1,15 @@
+p{
+    font-size: 50px;
+    font-family: 'comic sans ms';
+}
+h1{
+    justify-self: center;
+}
+body{
+    background-color: rgb(255, 255, 255);
+}
+div{
+    border: 6px solid black;
+    border-radius: 50px;
+    text-align: center;
+}

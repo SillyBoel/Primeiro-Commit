@@ -1,0 +1,129 @@
+<!-- <!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UFT-8">
+        <title>formulario</title>
+    </head>
+    <body>
+        <b><h1><center>FORMULARIO 1</center></h1></b>
+        <form action="/formulario" method="post">
+            <fieldset>
+                <legend>Nome e Email</legend>
+            <label for="nome">nome</label>
+            <input type="text" id="nome" name="nome">
+            <br>
+            <label for="email">email</label>
+            <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+        </fieldset>
+        <fieldset>
+            <label for="mensagem">mensagem</label>
+            <textarea name="mensagem" id="mensagem"></textarea>
+        </fieldset>
+            <button type="submit">enviar</button>
+        </form>
+    </body> -->
+
+<!-- <!DOCTYPE html>
+    <html lang="pt">
+        <head>
+            <meta charset="UFT-8">
+            <title>Cadastro ex2</title>
+        </head>
+        <body>
+            <b><h1><center>FORMULARIO 2</center></h1></b>
+            <fieldset>
+                <legend>Informações de Login</legend>
+                <label for="nome">nome do usuario</label>
+                <input type="text" placeholder="seu nome" id="nome" name="nome">
+                <br>
+                <label for="senha">senha</label>
+                <input type="password" placeholder="sua senha" id="senha" name="senha">
+            </fieldset>
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <label for="genero"><b>genero:</b></label>
+                <br>
+                <label >masculino</label>
+                <input type="radio" id="masculino" name="genero">
+                <br>
+                <label>feminino</label>
+                <input type="radio" id="feminino" name="genero">
+                <br>
+                <label>alem de binario</label>
+                <input type="radio" id="alem de binario" name="genero">
+                <br>
+                <hr>
+                <label for="data"><b>data de nascimento:</b></label>
+                <br>
+                <input type="date" name="data" id="date">
+            </fieldset>
+        </body> -->
+
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UFT-8" />
+    <title>formulario</title>
+  </head>
+  <body>
+    <b
+      ><h1><center>FORMULARIOS</center></h1></b
+    >
+    <form action="/formulario" method="post">
+      <fieldset>
+        <legend>Nome e Email</legend>
+        <label for="nome">nome</label>
+        <input type="text" id="nome" name="nome" placeholder="seu nome" />
+        <br />
+        <label for="email">email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="seu.email@exemplo.com"
+        />
+      </fieldset>
+      <fieldset>
+        <label for="mensagem">mensagem</label>
+        <textarea name="mensagem" id="mensagem"></textarea>
+      </fieldset>
+      <center><button type="submit">enviar</button></center>
+    </form>
+    <br /><br />
+    <form action="/formulario" method="post">
+      <fieldset>
+        <legend>Informações de Login</legend>
+        <label for="nome">nome do usuario</label>
+        <input type="text" placeholder="seu nome" id="nome" name="nome" />
+        <br />
+        <label for="senha">senha</label>
+        <input
+          type="password"
+          placeholder="sua senha"
+          id="senha"
+          name="senha"
+        />
+      </fieldset>
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label for="genero"><b>genero:</b></label>
+        <br />
+        <label>masculino</label>
+        <input type="radio" id="masculino" name="genero" />
+        <br />
+        <label>feminino</label>
+        <input type="radio" id="feminino" name="genero" />
+        <br />
+        <label>alem de binario</label>
+        <input type="radio" id="alem de binario" name="genero" />
+        <br />
+        <hr />
+        <label for="data"><b>data de nascimento:</b></label>
+        <br />
+        <input type="date" name="data" id="date" />
+      </fieldset>
+    </form>
+    <center><button type="submit">enviar</button></center>
+  </body>
+</html>
